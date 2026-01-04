@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  reactCompiler: true,
+  reactStrictMode: false, // <--- ESTO ES LA CLAVE
 };
 
 export default nextConfig;
